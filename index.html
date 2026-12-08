@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shopping Cart UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>SHOPPING CART<br>UI UPGRADE</h1><p>HTML | CSS</p></header>
+
+<section class="demo basic-demo">
+<h2>BASIC CART UI</h2>
+<article class="basic-cart cart" aria-label="Basic shopping cart">
+  <div class="cart-heading"><strong>Your Cart (<span class="basic-count">1</span>)</strong><button class="remove-cart" data-cart="basic" aria-label="Remove item">×</button></div>
+  <div class="basic-product">
+    <div class="shoe-thumb"><svg viewBox="0 0 100 70" role="img" aria-label="Black and white running shoe"><path d="M8 45 Q18 41 25 27 L38 19 Q44 35 57 38 L77 43 Q87 46 91 53 L91 59 L10 59 Q4 56 8 45Z" fill="#151b22"/><path d="M25 28 L38 20 L46 37 L34 43 L19 43Z" fill="#dfe3e9"/><path d="M43 36 Q59 40 79 45 L88 52 L26 52Z" fill="#e8ebef"/><path d="M11 57 L91 57 L91 62 L12 62 Q7 61 11 57Z" fill="#fff"/><path d="M40 29 L55 43 M48 27 L61 42 M57 31 L68 44" stroke="#aeb5bf" stroke-width="2" fill="none"/><path d="M13 49 Q42 55 84 52" stroke="#555d68" stroke-width="2" fill="none"/></svg></div>
+    <div class="basic-detail"><strong>Nike Sneakers</strong><small>Size: 42</small><b>$49.99</b></div>
+    <div class="basic-qty"><button data-step="-1" data-cart="basic" aria-label="Decrease quantity">−</button><span class="basic-quantity">1</span><button data-step="1" data-cart="basic" aria-label="Increase quantity">+</button></div>
+  </div>
+  <div class="basic-total"><span>Total</span><strong class="basic-total-value">$49.99</strong></div>
+  <button class="basic-checkout" data-checkout="Basic">Checkout</button>
+</article>
+</section>
+
+<section class="demo premium-demo">
+<h2>PREMIUM CART UI</h2>
+<article class="premium-box cart" aria-label="Premium shopping cart">
+  <div class="premium-header">
+    <div class="premium-title"><span class="cart-icon">▣</span><div><strong>Your Cart (<span class="premium-count">1</span>)</strong><small>Review your items</small></div></div>
+    <button class="remove-btn" aria-label="Remove item" title="Remove item">▤</button>
+  </div>
+  <div class="product">
+    <div class="thumb"><svg viewBox="0 0 100 70" role="img" aria-label="Red and black Nike Free running shoe"><path d="M8 45 Q18 41 25 27 L38 19 Q44 35 57 38 L77 43 Q87 46 91 53 L91 59 L10 59 Q4 56 8 45Z" fill="#e4142e"/><path d="M25 28 L38 20 L46 37 L34 43 L19 43Z" fill="#10151d"/><path d="M43 36 Q59 40 79 45 L88 52 L26 52Z" fill="#161b22"/><path d="M11 57 L91 57 L91 62 L12 62 Q7 61 11 57Z" fill="#f7f7fa"/><path d="M40 29 L55 43 M48 27 L61 42 M57 31 L68 44" stroke="#fff" stroke-width="2" fill="none"/><path d="M13 49 Q42 55 84 52" stroke="#f4a1ad" stroke-width="2" fill="none"/></svg></div>
+    <div class="details">
+      <h3>Nike Free</h3>
+      <div class="product-meta"><small>Size: 42</small><span class="color-option" aria-label="Red color"></span></div>
+    </div>
+    <div class="product-action"><strong class="unit-price">$49.99</strong><div class="stepper"><button data-step="-1" aria-label="Decrease quantity">−</button><span class="premium-quantity">1</span><button data-step="1" aria-label="Increase quantity">+</button></div></div>
+    <button class="wish-btn" aria-label="Add to wishlist" aria-pressed="false">♡</button>
+  </div>
+  <div class="progress">
+    <div class="progress-copy"><span>✦</span><strong>You save $10.00 more from FREE shipping!</strong></div>
+    <div class="progress-track"><span></span></div>
+  </div>
+  <div class="summary">
+    <div><span>Subtotal</span><strong class="subtotal">$49.99</strong></div>
+    <div><span>Shipping</span><strong class="shipping">$5.00</strong></div>
+    <div class="grand-total"><span>Total</span><strong class="total">$54.99</strong></div>
+  </div>
+  <div class="checkout-area">
+    <button class="premium-btn" data-checkout="Premium"><span>♧</span> Proceed to Checkout <b>→</b></button>
+    <button class="wishlist-btn" aria-label="Add to wishlist" aria-pressed="false">♡</button>
+  </div>
+</article>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<section class="code-grid" aria-label="Readable source code from the video">
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;div class="premium-box"&gt;
+  &lt;div class="premium-header"&gt;
+    &lt;div class="title"&gt;&lt;/div&gt;
+    &lt;button class="remove-btn"&gt;&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class="product"&gt;
+    &lt;div class="thumb"&gt;&lt;/div&gt;
+    &lt;div class="details"&gt;
+      &lt;h3&gt;Nike Free&lt;/h3&gt;
+      &lt;div class="product-meta"&gt;
+        &lt;small&gt;Size : 42&lt;/small&gt;
+        &lt;div class="color-option"&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="product-action"&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="progress"&gt;&lt;/div&gt;
+  &lt;div class="summary"&gt;&lt;/div&gt;
+  &lt;div class="checkout-area"&gt;
+    &lt;button class="premium-btn"&gt;&lt;/button&gt;
+    &lt;button class="wishlist-btn"&gt;&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.product</em> {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  background: #faf9ff;
+  border: 1px solid #ece8ff;
+}
+
+<em>.thumb</em> {
+  width: 62px;
+  height: 62px;
+  border-radius: 16px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+<em>.stepper</em> {
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid #ece8ff;
+}
+
+<em>.progress span</em> {
+  background: linear-gradient(
+    90deg, #6d4cff, #a855f7);
+}
+
+<em>.premium-btn</em> {
+  background: linear-gradient(
+    135deg, #6d4cff, #9b4dff);
+  box-shadow: 0 16px 35px rgba(109,76,255,.28);
+}</code></pre></div>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
